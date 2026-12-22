@@ -121,4 +121,29 @@
   if (footerCopy) {
     footerCopy.textContent = `© ${new Date().getFullYear()} Kamuni Udaya Sree. All rights reserved.`;
   }
+
+  // 7. Subtle cursor-following portrait animation
+  const portrait = document.getElementById("profile-illustration");
+  const portraitHead = document.getElementById("avatar-head");
+  const pupils = document.querySelectorAll(".avatar-pupil");
+
+  if (portrait && portraitHead && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    portrait.addEventListener("pointermove", (event) => {
+      const box = portrait.getBoundingClientRect();
+      const x = (event.clientX - (box.left + box.width / 2)) / (box.width / 2);
+      const y = (event.clientY - (box.top + box.height / 2)) / (box.height / 2);
+      const moveX = Math.max(-1, Math.min(1, x));
+      const moveY = Math.max(-1, Math.min(1, y));
+      portraitHead.style.transform = `rotate(${moveX * 3}deg) translate(${moveX * 2}px, ${moveY * 1.5}px)`;
+      pupils.forEach((pupil) => {
+        pupil.style.transform = `translate(${moveX * 3}px, ${moveY * 1.5}px)`;
+      });
+    });
+
+    portrait.addEventListener("pointerleave", () => {
+      portraitHead.style.transform = "rotate(0deg) translate(0, 0)";
+      pupils.forEach((pupil) => { pupil.style.transform = "translate(0, 0)"; });
+    });
+  }
+
 })();
