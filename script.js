@@ -1,4 +1,3 @@
-```javascript
 (() => {
 
   // IMAGE FRAME COUNTS
@@ -370,4 +369,3 @@
   init();
 
 })();
-```
