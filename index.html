@@ -1,423 +1,390 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kamuni Udaya Sree — Data Analyst &amp; Software Developer</title>
-  <meta name="description" content="Portfolio of Kamuni Udaya Sree, a final-year B.Tech (ECE) student and Data Analyst Intern specializing in Python, SQL, Power BI, machine learning, and interactive web dashboards.">
-  <meta property="og:title" content="Kamuni Udaya Sree — Data Analyst &amp; Software Developer">
-  <meta property="og:description" content="Data analytics, machine learning, SQL, Power BI, and Flask web applications built by Kamuni Udaya Sree.">
-  <meta property="og:type" content="website">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <title>Kamuni Udaya Sree | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
 </head>
-<body>
 
-  <!-- Skip link for accessibility -->
-  <a class="skip-link" href="#main">Skip to content</a>
+<body class="is-loading">
 
-  <!-- Header / Navigation -->
-  <header class="site-header" id="site-header">
-    <div class="container nav-inner">
-      <a class="brand" href="#home" aria-label="Kamuni Udaya Sree Home">
-        Udaya<span class="brand-dot">.</span>
-      </a>
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
 
-      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-      </nav>
+  <!-- Navigation -->
+  <header class="topbar">
+    <a href="#top" class="brand-script">Udaya</a>
 
-      <div class="nav-actions">
-        <a class="btn btn-sm btn-outline" href="mailto:kamuniudayasree@gmail.com">Hire Me</a>
-        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-    </div>
+    <nav class="glass-nav" aria-label="Primary">
+      <a href="#work">Projects</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </header>
 
-  <main id="main">
+  <main id="top">
 
-    <!-- Hero -->
-    <section class="hero" id="home">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">Data Analyst Intern &middot; Final-Year B.Tech (ECE)</p>
-          <h1>Kamuni Udaya Sree</h1>
-          <p class="hero-lead">
-            I turn raw operational, sales, and customer datasets into clear insights, predictive models, and interactive web dashboards using Python, SQL, Power BI, and Flask.
-          </p>
+    <!-- HERO SECTION -->
+    <section class="hero" aria-label="Introduction">
 
-          <div class="hero-cta">
-            <a class="btn btn-primary" href="#projects">View Projects</a>
-            <a class="btn btn-outline" href="#contact">Get in Touch</a>
-          </div>
+      <div class="hero-radial" aria-hidden="true"></div>
+      <div class="hero-noise" aria-hidden="true"></div>
 
-          <div class="hero-links" aria-label="External profiles">
-            <a href="https://github.com/kamuniudayasree-prog" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
-            <a href="https://www.linkedin.com/in/udayasree-kamuni-bb4335352/" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a>
-            <a href="mailto:kamuniudayasree@gmail.com">kamuniudayasree@gmail.com</a>
-          </div>
-        </div></div>
-    </section>
-
-    <!-- About -->
-    <section class="section reveal" id="about">
-      <div class="container split-layout">
-        <div class="section-heading">
-          <span class="section-index">01</span>
-          <h2>About</h2>
-        </div>
-        <div class="about-body">
-          <p>
-            I'm a final-year Electronics and Communication Engineering student at <strong>JNTUH University College of Engineering Jagtial</strong> (expected 2027), currently working remotely as a <strong>Data Analyst Intern at Unified Mentor</strong>.
-          </p>
-          <p>
-            My focus sits where data analysis meets practical software: cleaning messy datasets, running exploratory analysis, writing clean SQL queries, benchmarking machine learning models honestly (including documenting when a model has weak signal), and deploying easy-to-use dashboards that non-technical stakeholders can actually explore.
-          </p>
-          <dl class="about-meta">
-            <div>
-              <dt>Location</dt>
-              <dd>Jangaon, Telangana, India (Open to Relocate)</dd>
-            </div>
-            <div>
-              <dt>Target Roles</dt>
-              <dd>Data Analyst, Junior BI / SQL Analyst, Python Developer</dd>
-            </div>
-            <div>
-              <dt>Availability</dt>
-              <dd>Immediate for internships &amp; 2027 fresher opportunities</dd>
-            </div>
-          </dl>
-        </div>
+      <!-- Animated Character -->
+      <div class="avatar-stage">
+        <canvas
+          id="avatarCanvas"
+          width="720"
+          height="1280"
+          aria-label="Interactive animated professional character">
+        </canvas>
       </div>
-    </section>
 
-    <!-- Experience -->
-    <section class="section section-alt reveal" id="experience">
-      <div class="container split-layout">
-        <div class="section-heading">
-          <span class="section-index">02</span>
-          <h2>Experience</h2>
+      <!-- Introduction -->
+      <div class="hero-copy">
+
+        <p class="eyebrow">HELLO, I'M</p>
+
+        <h1 class="hero-name">Udaya Sree</h1>
+
+        <h2 class="hero-role">
+          Software Developer | Data Analyst
+        </h2>
+
+        <p class="hero-intro">
+          I'm Kamuni Udaya Sree, a B.Tech Electronics and
+          Communication Engineering graduate-in-progress
+          passionate about Python, Data Analytics, Machine
+          Learning, and Software Development.
+
+          I enjoy building practical projects and turning
+          ideas into useful applications.
+        </p>
+
+        <div class="hero-actions">
+
+          <a href="#work" class="btn btn-outline">
+            Explore My Work
+          </a>
+
+          <a href="#contact" class="btn btn-solid">
+            Let's Connect &rarr;
+          </a>
+
         </div>
-        <div class="timeline">
-          <article class="exp-card">
-            <div class="exp-header">
-              <div>
-                <h3>Data Analyst Intern</h3>
-                <p class="exp-org">Unified Mentor &middot; Remote</p>
-              </div>
-              <span class="exp-date">Oct 2026 &ndash; Present</span>
-            </div>
-            <ul class="exp-list">
-              <li>Preprocessed and analyzed real-world supply-chain, real-estate, and retail datasets using Python (Pandas, NumPy) and SQL to uncover demand, shipping, and customer-behavior patterns.</li>
-              <li>Built and evaluated supervised and unsupervised ML models in Scikit-learn (Gradient Boosting, Random Forest, Linear Regression, K-Means, Hierarchical Clustering), transparently documenting model accuracy and operational limitations.</li>
-              <li>Developed and deployed interactive dashboards and data applications using Streamlit, Plotly, Flask, and SQLite with dynamic filters, KPI views, and automated inventory/sales tracking.</li>
-            </ul>
-          </article>
-        </div>
+
       </div>
+
+      <span class="scroll-indicator" aria-hidden="true">
+        SCROLL TO EXPLORE
+      </span>
+
     </section>
 
-    <!-- Projects -->
-    <section class="section reveal" id="projects">
+
+    <!-- PROJECTS SECTION -->
+    <section id="work" class="section section-work">
+
       <div class="container">
-        <div class="projects-top">
-          <div class="section-heading">
-            <span class="section-index">03</span>
-            <h2>Selected Projects</h2>
-          </div>
 
-          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
-            <button class="filter-btn is-active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
-            <button class="filter-btn" type="button" data-filter="analytics" role="tab" aria-selected="false">Analytics &amp; ML</button>
-            <button class="filter-btn" type="button" data-filter="web" role="tab" aria-selected="false">Web &amp; Apps</button>
-            <button class="filter-btn" type="button" data-filter="sqlbi" role="tab" aria-selected="false">SQL &amp; BI</button>
-            <button class="filter-btn" type="button" data-filter="ece" role="tab" aria-selected="false">Academic / ECE</button>
-          </div>
-        </div>
+        <h2 class="section-title">My Projects</h2>
 
-        <div class="projects-grid" id="projects-grid">
+        <p class="section-description">
+          Projects I developed during my Data Analyst internship.
+        </p>
 
-          <!-- Project 01 -->
-          <article class="project-card" data-category="analytics">
-            <div class="project-top">
-              <span class="project-num">01</span>
-              <span class="project-tag">ML &amp; Optimization</span>
-            </div>
-            <h3>Factory Reallocation &amp; Shipping Optimization</h3>
-            <p class="project-desc">
-              Analyzed <strong>10,194</strong> order records across <strong>15</strong> products and simulated <strong>240</strong> reallocation scenarios. Estimated <strong>19.1M unit-km (24.5%)</strong> potential distance reduction (up to 53.6% per product) and honestly flagged exploratory lead-time model limits (Gradient Boosting R&sup2;&nbsp;=&nbsp;0.019, MAE&nbsp;=&nbsp;212.34).
+        <div class="work-grid">
+
+          <!-- PROJECT 1 -->
+          <article class="work-card">
+
+            <span class="project-number">01</span>
+
+            <h3>
+              Factory Reallocation & Shipping Optimization
+            </h3>
+
+            <p>
+              Developed a recommendation system for Nassau Candy
+              to identify better factory allocation and reduce
+              shipping distance using Python, Pandas, K-Means
+              Clustering, and Machine Learning.
             </p>
-            <ul class="tech-list" aria-label="Technologies used">
-              <li>Python</li>
-              <li>Pandas</li>
-              <li>Scikit-learn</li>
-              <li>Streamlit</li>
-            </ul>
-            <div class="project-links">
-              <a class="link-primary" href="https://a47vyjmrhanvitwfkh4r7y.streamlit.app/" target="_blank" rel="noopener noreferrer">Live Demo &nearr;</a>
-              <a href="https://github.com/kamuniudayasree-prog/nassau-candy-factory-optimization" target="_blank" rel="noopener noreferrer">Source Code &nearr;</a>
+
+            <div class="project-tags">
+              <span>Python</span>
+              <span>Pandas</span>
+              <span>Machine Learning</span>
+              <span>Data Analysis</span>
             </div>
+
+            <a
+              href="https://github.com/kamuniudayasree-prog"
+              target="_blank"
+              rel="noopener noreferrer">
+              View Project &rarr;
+            </a>
+
           </article>
 
-          <!-- Project 02 -->
-          <article class="project-card" data-category="analytics">
-            <div class="project-top">
-              <span class="project-num">02</span>
-              <span class="project-tag">Clustering &amp; Dashboard</span>
-            </div>
-            <h3>Real Estate Buyer Segmentation</h3>
-            <p class="project-desc">
-              Engineered buyer-behavior features and compared K-Means (Silhouette&nbsp;<strong>0.1978</strong>) vs. Hierarchical Clustering (<strong>0.1496</strong>). Profiled 3 segments &mdash; <em>Moderate-Value</em>, <em>Premium Property</em>, and <em>Frequent Portfolio Buyers</em> &mdash; inside a 4-section Streamlit app with CSV export.
+
+          <!-- PROJECT 2 -->
+          <article class="work-card">
+
+            <span class="project-number">02</span>
+
+            <h3>
+              GreenLeaf Inventory & Sales Management System
+            </h3>
+
+            <p>
+              Built a web-based inventory and sales management
+              application for grocery stores. It includes product
+              management, billing, stock tracking, sales reports,
+              and an analytics dashboard.
             </p>
-            <ul class="tech-list" aria-label="Technologies used">
-              <li>Python</li>
-              <li>Scikit-learn</li>
-              <li>Plotly</li>
-              <li>Streamlit</li>
-            </ul>
-            <div class="project-links">
-              <a class="link-primary" href="https://real-estate-buyer-segmentation-czc5ahvrycrnhqnyayukgk.streamlit.app/" target="_blank" rel="noopener noreferrer">Live Demo &nearr;</a>
-              <a href="https://github.com/kamuniudayasree-prog/Real-Estate-Buyer-Segmentation" target="_blank" rel="noopener noreferrer">Source Code &nearr;</a>
+
+            <div class="project-tags">
+              <span>Python</span>
+              <span>Flask</span>
+              <span>SQLite</span>
+              <span>HTML</span>
+              <span>CSS</span>
             </div>
+
+            <a
+              href="https://github.com/kamuniudayasree-prog/GreenLeaf-Grocers-Inventory-System"
+              target="_blank"
+              rel="noopener noreferrer">
+              View Project &rarr;
+            </a>
+
           </article>
 
-          <!-- Project 03 -->
-          <article class="project-card" data-category="web">
-            <div class="project-top">
-              <span class="project-num">03</span>
-              <span class="project-tag">Full-Stack Web App</span>
-            </div>
-            <h3>GreenLeaf Grocers &mdash; Inventory &amp; Sales System</h3>
-            <p class="project-desc">
-              Deployed role-based (Admin &amp; Cashier) grocery management app with CRUD inventory, discount billing, printable invoices, automated stock updates, expiry/low-stock alerts, CSV import/export, PostgreSQL readiness (<code>psycopg2</code>), and an interactive Plotly sales dashboard.
-            </p>
-            <ul class="tech-list" aria-label="Technologies used">
-              <li>Flask</li>
-              <li>SQLite</li>
-              <li>Plotly</li>
-              <li>HTML / CSS</li>
-              <li>Render</li>
-            </ul>
-            <div class="project-links">
-              <a class="link-primary" href="https://greenleaf-grocers-inventory-system.onrender.com" target="_blank" rel="noopener noreferrer">Live Demo &nearr;</a>
-              <a href="https://github.com/kamuniudayasree-prog/GreenLeaf-Grocers-Inventory-System" target="_blank" rel="noopener noreferrer">Source Code &nearr;</a>
-            </div>
-          </article>
 
-          <!-- Project 04 -->
-          <article class="project-card" data-category="sqlbi">
-            <div class="project-top">
-              <span class="project-num">04</span>
-              <span class="project-tag">BI &amp; Reporting</span>
-            </div>
-            <h3>E-Commerce Sales &amp; Customer Intelligence</h3>
-            <p class="project-desc">
-              Explored a <strong>5,901-row</strong> SuperStore sales dataset using Python and SQL to track sales trends, product performance, and customer KPIs, culminating in an interactive Power BI dashboard for revenue analysis.
-            </p>
-            <ul class="tech-list" aria-label="Technologies used">
-              <li>Power BI</li>
-              <li>Python</li>
-              <li>SQL</li>
-              <li>Pandas</li>
-              <li>Seaborn</li>
-            </ul>
-            <div class="project-links">
-              <a href="https://github.com/kamuniudayasree-prog/ecommerce-sales-customer-intelligence" target="_blank" rel="noopener noreferrer">Source Code &nearr;</a>
-            </div>
-          </article>
+          <!-- PROJECT 3 -->
+          <article class="work-card">
 
-          <!-- Project 05 -->
-          <article class="project-card" data-category="sqlbi">
-            <div class="project-top">
-              <span class="project-num">05</span>
-              <span class="project-tag">SQL Analytics</span>
-            </div>
-            <h3>Customer Analysis Using SQL</h3>
-            <p class="project-desc">
-              Built relational tables and documented reporting queries using <code>JOIN</code>, <code>GROUP BY</code>, <code>HAVING</code>, <code>CASE WHEN</code> customer-tier segmentation, repeat-customer tracking, city-wise revenue, and monthly trend analysis.
-            </p>
-            <ul class="tech-list" aria-label="Technologies used">
-              <li>SQL</li>
-              <li>SQLite</li>
-              <li>Reporting</li>
-            </ul>
-            <div class="project-links">
-              <a href="https://github.com/kamuniudayasree-prog/customer-analysis-sql" target="_blank" rel="noopener noreferrer">Source Code &nearr;</a>
-            </div>
-          </article>
+            <span class="project-number">03</span>
 
-          <!-- Project 06: Uncomment this card after moving Spotify to its own GitHub repo!
-          <article class="project-card" data-category="sqlbi">
-            <div class="project-top">
-              <span class="project-num">06</span>
-              <span class="project-tag">Power BI</span>
-            </div>
-            <h3>Spotify Data Analysis &amp; Visualization</h3>
-            <p class="project-desc">
-              Interactive Power BI report examining streaming patterns, audio features, and listener trends with clear visual breakdowns and KPI cards.
-            </p>
-            <ul class="tech-list" aria-label="Technologies used">
-              <li>Power BI</li>
-              <li>Data Visualization</li>
-              <li>DAX</li>
-            </ul>
-            <div class="project-links">
-              <a href="https://github.com/kamuniudayasree-prog/spotify-data-analysis-powerbi" target="_blank" rel="noopener noreferrer">Source Code &nearr;</a>
-            </div>
-          </article>
-          -->
+            <h3>
+              Real Estate Buyer Segmentation
+            </h3>
 
-          <!-- Project 06 (ECE) -->
-          <article class="project-card" data-category="ece">
-            <div class="project-top">
-              <span class="project-num">06</span>
-              <span class="project-tag">Academic / ECE</span>
-            </div>
-            <h3>Biometric Voting System Using Arduino</h3>
-            <p class="project-desc">
-              Hardware prototype integrating an Arduino microcontroller and fingerprint sensor to verify voter identity and prevent duplicate ballot submissions.
+            <p>
+              Developed a Machine Learning application to
+              group real estate buyers based on their
+              characteristics and purchasing behaviour
+              using K-Means Clustering.
             </p>
-            <ul class="tech-list" aria-label="Technologies used">
-              <li>Arduino</li>
-              <li>Fingerprint Sensor</li>
-              <li>Embedded Systems</li>
-            </ul>
-            <div class="project-links">
-              <span class="link-muted">Academic Hardware Project</span>
-            </div>
-          </article>
 
-          <!-- Project 07 (ECE) -->
-          <article class="project-card" data-category="ece">
-            <div class="project-top">
-              <span class="project-num">07</span>
-              <span class="project-tag">Academic / ECE</span>
+            <div class="project-tags">
+              <span>Python</span>
+              <span>NumPy</span>
+              <span>Pandas</span>
+              <span>K-Means</span>
+              <span>Streamlit</span>
             </div>
-            <h3>GPS Tracking Using RFID</h3>
-            <p class="project-desc">
-              Embedded tracking prototype combining RFID identification with Arduino to demonstrate real-time object identification and basic location logging.
-            </p>
-            <ul class="tech-list" aria-label="Technologies used">
-              <li>RFID</li>
-              <li>Arduino</li>
-              <li>Embedded Systems</li>
-            </ul>
-            <div class="project-links">
-              <span class="link-muted">Academic Hardware Project</span>
-            </div>
+
+            <a
+              href="https://github.com/kamuniudayasree-prog/Real-Estate-Buyer-Segmentation"
+              target="_blank"
+              rel="noopener noreferrer">
+              View Project &rarr;
+            </a>
+
           </article>
 
         </div>
+
       </div>
+
     </section>
 
-    <!-- Skills -->
-    <section class="section section-alt reveal" id="skills">
-      <div class="container split-layout">
-        <div class="section-heading">
-          <span class="section-index">04</span>
-          <h2>Technical Skills</h2>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section section-about">
+
+      <div class="container">
+
+        <h2 class="section-title">About Me</h2>
+
+        <p class="about-text">
+
+          I'm Kamuni Udaya Sree, an Electronics and
+          Communication Engineering student at JNTUH
+          University College of Engineering Jagtial.
+
+          I have completed a Data Analyst internship at
+          Unified Mentor, where I worked on real-world
+          projects involving Python, SQL, Data Analysis,
+          Machine Learning, and application development.
+
+          I'm interested in starting my professional career
+          in Software Development and Data Analytics.
+
+          I believe in continuous learning, practical
+          experience, and improving my technical skills.
+
+        </p>
+
+        <div class="education-details">
+
+          <h3>Education</h3>
+
+          <p>
+            <strong>B.Tech – Electronics and Communication Engineering</strong>
+          </p>
+
+          <p>
+            JNTUH University College of Engineering Jagtial
+          </p>
+
+          <p>
+            CGPA: 6.95
+          </p>
+
         </div>
-        <div class="skills-table">
-          <div class="skill-row">
-            <h3>Programming &amp; Databases</h3>
-            <p>Python, SQL (SQLite, MySQL), C, DBMS</p>
-          </div>
-          <div class="skill-row">
-            <h3>Data Analysis &amp; Statistics</h3>
-            <p>Pandas, NumPy, Excel, Exploratory Data Analysis (EDA), Data Preprocessing, Feature Engineering</p>
-          </div>
-          <div class="skill-row">
-            <h3>Visualization &amp; BI</h3>
-            <p>Power BI, Streamlit, Plotly, Matplotlib, Seaborn</p>
-          </div>
-          <div class="skill-row">
-            <h3>Machine Learning</h3>
-            <p>Scikit-learn, K-Means Clustering, Hierarchical Clustering, Linear Regression, Random Forest, Gradient Boosting, StandardScaler, Elbow Method, Silhouette Score</p>
-          </div>
-          <div class="skill-row">
-            <h3>Tools &amp; Web Basics</h3>
-            <p>Git, GitHub, Jupyter Notebook, Google Colab, Flask, Render, Gunicorn, HTML, CSS, JavaScript</p>
-          </div>
+
+        <div class="internship-details">
+
+          <h3>Internship Experience</h3>
+
+          <p>
+            <strong>Data Analyst Intern – Unified Mentor</strong>
+          </p>
+
+          <p>
+            Worked on data analysis, data visualization,
+            Machine Learning, and Python-based projects.
+          </p>
+
         </div>
+
       </div>
+
     </section>
 
-    <!-- Education -->
-    <section class="section reveal" id="education">
-      <div class="container split-layout">
-        <div class="section-heading">
-          <span class="section-index">05</span>
-          <h2>Education</h2>
-        </div>
-        <div class="edu-list">
-          <div class="edu-item edu-primary">
-            <div class="edu-header">
-              <h3>B.Tech &mdash; Electronics and Communication Engineering</h3>
-              <span class="exp-date">2023 &ndash; 2027 (Expected)</span>
-            </div>
-            <p class="edu-school">JNTUH University College of Engineering Jagtial, Telangana</p>
-            <p class="edu-score">CGPA: 6.95 / 10</p>
-          </div>
-          <div class="edu-item">
-            <div class="edu-header">
-              <h3>Intermediate (MPC)</h3>
-              <span class="edu-meta">Narayana Junior College</span>
-            </div>
-          </div>
-          <div class="edu-item">
-            <div class="edu-header">
-              <h3>Secondary School Certificate (SSC)</h3>
-              <span class="edu-meta">Sri Sai Prashanthi Vidyaniketan</span>
-            </div>
-          </div>
-        </div>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section section-skills">
+
+      <div class="container">
+
+        <h2 class="section-title">Technical Skills</h2>
+
+        <p class="section-description">
+          Technologies and tools I have worked with.
+        </p>
+
+        <ul class="skill-pills">
+
+          <li>Python</li>
+          <li>SQL</li>
+          <li>Excel</li>
+          <li>Power BI</li>
+          <li>NumPy</li>
+          <li>Pandas</li>
+          <li>Matplotlib</li>
+          <li>Seaborn</li>
+          <li>Machine Learning</li>
+          <li>Scikit-learn</li>
+          <li>Flask</li>
+          <li>Streamlit</li>
+          <li>SQLite</li>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>Git</li>
+          <li>GitHub</li>
+          <li>Google Colab</li>
+
+        </ul>
+
       </div>
+
     </section>
 
-    <!-- Contact -->
-    <section class="section contact-section reveal" id="contact">
-      <div class="container contact-inner">
-        <span class="section-index">06 &middot; Contact</span>
-        <h2>Open to Data Analyst internships &amp; 2027 fresher roles.</h2>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section section-contact">
+
+      <div class="container contact-box">
+
+        <h2 class="section-title">Let's Connect</h2>
+
         <p class="contact-sub">
-          Based in Jangaon, Telangana, India &mdash; open to remote roles and relocation across Hyderabad, Bengaluru, Pune, or Chennai.
+
+          I'm open to entry-level opportunities in
+          Software Development and Data Analytics.
+
+          Let's connect and build something meaningful!
+
         </p>
 
         <div class="contact-actions">
-          <a class="btn btn-primary" href="mailto:kamuniudayasree@gmail.com">Send an Email</a>
-          <button class="btn btn-outline" id="copy-email-btn" type="button" data-email="kamuniudayasree@gmail.com">
-            Copy Email
-          </button>
-          <a class="btn btn-ghost" href="https://www.linkedin.com/in/udayasree-kamuni-bb4335352/" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a>
-          <a class="btn btn-ghost" href="https://github.com/kamuniudayasree-prog" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+
+          <a
+            href="https://www.linkedin.com/in/udayasree-kamuni-bb4335352/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline-dark">
+
+            LinkedIn
+
+          </a>
+
+          <a
+            href="https://github.com/kamuniudayasree-prog"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-solid-dark">
+
+            GitHub &rarr;
+
+          </a>
+
         </div>
 
-        <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
       </div>
+
     </section>
 
   </main>
 
+
+  <!-- FOOTER -->
   <footer class="site-footer">
+
     <div class="container footer-inner">
-      <p id="footer-copy">&copy; 2026 Kamuni Udaya Sree. All rights reserved.</p>
-      <a href="#home" class="back-top">Back to top &uarr;</a>
+
+      <span>Kamuni Udaya Sree</span>
+
+      <span>Software Developer | Data Analyst</span>
+
+      <span>© 2026 All Rights Reserved</span>
+
     </div>
+
   </footer>
 
-  <script src="script.js"></script>
+
+  <!-- JavaScript -->
+  <script src="script.js" defer></script>
+
 </body>
 </html>
+```
